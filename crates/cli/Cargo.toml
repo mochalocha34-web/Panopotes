@@ -1,0 +1,17 @@
+[package]
+name = "panoptes-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "panoptes"
+path = "src/main.rs"
+
+[dependencies]
+panoptes-core = { path = "../core" }
+panoptes-bridge = { path = "../bridge" }
+panoptes-eyes = { path = "../eyes" }
+panoptes-hands = { path = "../hands" }
+panoptes-files = { path = "../files" }
+panoptes-link = { path = "../link" }

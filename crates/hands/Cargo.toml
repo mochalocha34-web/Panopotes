@@ -1,0 +1,17 @@
+[package]
+name = "panoptes-hands"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+panoptes-protocol = { path = "../protocol" }
+serde.workspace = true
+thiserror.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+# VERIFY: confirm exact windows crate features on Windows toolchain
+windows = { version = "0.58", features = [
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
