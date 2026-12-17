@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "panoptes": {
+      "command": "C:\\Panoptes\\prototype\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Panoptes\\prototype\\server.py"],
+      "env": {
+        "PANOPTES_WORKSPACE": "C:\\Users\\YOUR_USER\\PanoptesWorkspace"
+      }
+    }
+  }
+}
