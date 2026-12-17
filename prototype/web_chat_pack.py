@@ -44,7 +44,7 @@ def pack_workspace(rel_dir: str = "", max_total_bytes: int = 120_000) -> str:
 
 
 def apply_changes(changes_path: Path) -> None:
-    items = json.loads(changes_path.read_text(encoding="utf-8"))
+    items = json.loads(changes_path.read_text(encoding="utf-8-sig"))
     if not isinstance(items, list):
         raise ValueError("Expected a JSON list of {path, content} objects.")
     for item in items:
